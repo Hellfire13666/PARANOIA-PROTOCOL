@@ -147,18 +147,52 @@ Format-specific verification varies.
 
 ## Installation
 
-### EASY FOUR // ONE WORD START
+**Public release status: PENDING.** Both installation recipes below are the intended release commands, not working public installation instructions yet. The public repository currently provides the showcase; `install.sh` and the distributable source package must be published and clean-install verified before use.
 
-The existing local edition uses:
+### EASY FOUR // FOUR-STEP INSTALL
+
+**01 · Clone**
+
+~~~bash
+git clone https://github.com/Hellfire13666/PARANOIA-PROTOCOL.git
+~~~
+
+**02 · Enter the directory**
+
+~~~bash
+cd PARANOIA-PROTOCOL
+~~~
+
+**03 · Install (pending public installer)**
+
+~~~bash
+bash install.sh
+~~~
+
+**04 · Launch**
 
 ~~~bash
 paranoia
 ~~~
 
-The public installer and distributable source package
-are pending review and clean-install verification.
+### ONE-PIECE INSTALL // SINGLE PASTE
 
-This repository currently provides the public showcase.
+Intended command for the future verified public release. Do not run until the installer and source package are available.
+
+~~~bash
+git clone https://github.com/Hellfire13666/PARANOIA-PROTOCOL.git &&
+cd PARANOIA-PROTOCOL &&
+bash install.sh &&
+paranoia
+~~~
+
+### ONE WORD START
+
+For the existing installed local edition:
+
+~~~bash
+paranoia
+~~~
 
 ## Release Center
 
