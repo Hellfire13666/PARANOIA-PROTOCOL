@@ -8,17 +8,13 @@
 
 **INTELLIGENCE WITHOUT THE NOISE**
 
-![C](https://img.shields.io/badge/ENGINE-C-347BFF?style=for-the-badge)
-![Python](https://img.shields.io/badge/ADAPTERS-PYTHON-B745FF?style=for-the-badge)
-![HTML](https://img.shields.io/badge/DASHBOARD-HTML-FF1493?style=for-the-badge)
-![Linux](https://img.shields.io/badge/PLATFORM-LINUX-BAFF42?style=for-the-badge)
+**💙 C ENGINE · 💜 PYTHON · 🩷 HTML · 💚 LINUX**
 
 [Overview](#overview) · [Cockpit](#cockpit) · [Advocacy](#-love-without-silence-) · [Recipes](#research-recipes) · [Installation](#installation) · [Vaults](#phantom-network)
 
 ---
 
-![Slots](https://img.shields.io/badge/COCKPIT-20_SLOTS-8B3DFF?style=for-the-badge)
-![Reactor](https://img.shields.io/badge/REACTOR-17%2F20-39FF14?style=for-the-badge)
+**🌈 20 COCKPIT SLOTS · ⚡ 17/20 REACTOR**
 
 </div>
 
