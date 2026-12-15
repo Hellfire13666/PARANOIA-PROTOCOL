@@ -13,7 +13,7 @@
 ![HTML](https://img.shields.io/badge/DASHBOARD-HTML-FF1493?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/PLATFORM-LINUX-BAFF42?style=for-the-badge)
 
-[Overview](#overview) · [Cockpit](#cockpit) · [Recipes](#research-recipes) · [Installation](#installation) · [Vaults](#phantom-network)
+[Overview](#overview) · [Cockpit](#cockpit) · [Advocacy](#-love-without-silence-) · [Recipes](#research-recipes) · [Installation](#installation) · [Vaults](#phantom-network)
 
 ---
 
@@ -67,10 +67,37 @@ knowledge preservation and responsible public-source exploration.
 | 19 | RABBIT HOLE RIOT XL | LIVE |
 | 20 | TRANSPARENCY ARCHIVES XL | LIVE |
 
-**LOVE WITHOUT SILENCE**
+<div align="center">
 
-59 campaign hashtags · 8 divisions · 60 resources
-· 29 evidence references
+## 🦋 LOVE WITHOUT SILENCE 🦋
+
+**💜 HEART SIGNAL // ADVOCACY SPECTRUM 🩵**
+
+*Behind every hashtag is a human story. Behind every survivor is a voice worth hearing.*
+
+![Campaign hashtags](https://img.shields.io/badge/CAMPAIGN_HASHTAGS-59-8B3DCC?style=for-the-badge)
+![Advocacy divisions](https://img.shields.io/badge/ADVOCACY_DIVISIONS-08-008C95?style=for-the-badge)
+
+![Resources](https://img.shields.io/badge/RESOURCES-60-008C95?style=for-the-badge)
+![Evidence references](https://img.shields.io/badge/EVIDENCE_REFERENCES-29-8B3DCC?style=for-the-badge)
+
+</div>
+
+| Circuit | Purpose |
+| --- | --- |
+| 💜 **16 · HASHTAG REIGN XL** | Awareness, solidarity and survivor advocacy |
+| 🩵 **17 · HEART SIGNAL XL** | Academic publications, education and research |
+| 🔐 **PRIVACY & OPSEC** | Protect survivors, respect consent and safeguard identities |
+| 🌈 **RESEARCH OPERATIONS** | Discover, read, verify and preserve public knowledge |
+| 🍯 **HONEYHOLE** | Preserve knowledge with care |
+
+<div align="center">
+
+**NO VOICE FORGOTTEN. NO STORY WITHOUT VALUE.**
+
+*With love from RosieGlitchbyte 💜*
+
+</div>
 
 ### SPECIAL CONTROLS
 
